@@ -1,4 +1,4 @@
-#Tool Installation
+### Tool Installation
 ## yosys
 
 ![WhatsApp Image 2024-04-16 at 21 25 34](https://github.com/tushgpats/sfal-vsd/assets/47535296/4841b677-db74-4613-bf41-0a9e486b14d8)
